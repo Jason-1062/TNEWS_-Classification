@@ -1,0 +1,11 @@
+torch
+transformers
+scikit-learn
+tensorboard
+tqdm
+numpy
+requests
+jieba
+joblib
+seaborn
+matplotlib

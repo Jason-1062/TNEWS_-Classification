@@ -1,0 +1,2 @@
+训练总耗时: 329.02 秒
+使用显卡: NVIDIA RTX 5880 Ada Generation
